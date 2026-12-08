@@ -1,16 +1,16 @@
-# LaunchGuard
+# LaunchGuard: Proof of Rug Making
 
-**Proof of Rug Making. Not Rug Pulling.**
+**Not Rug Pulling.**
 
 **Know the developer behind the token.**
 
 [Live demo](https://launchguard.vip) · Built by **ArtemisInk** for the **CoinGecko Long Tail Hackathon 2026**, Analytics, Data & Media.
 
-LaunchGuard is an educational Solana token research tool. Search a token by mint, name, symbol, or a reported developer wallet, then follow the wallet to a profile of other tokens attributed to it. Profiles describe observable patterns rather than assign scam labels or investment-risk scores.
+LaunchGuard: Proof of Rug Making is an educational Solana token research tool. Search a token by mint, name, symbol, or a reported developer wallet, then follow the wallet to a profile of other tokens attributed to it. Profiles describe observable patterns rather than assign scam labels or investment-risk scores.
 
 ## Demo video
 
-[Watch the LaunchGuard hackathon demo on YouTube](https://youtu.be/pnzzSpwenEk)
+[Watch the LaunchGuard: Proof of Rug Making hackathon demo on YouTube](https://youtu.be/pnzzSpwenEk)
 
 ## What it does
 

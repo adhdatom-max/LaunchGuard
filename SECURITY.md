@@ -1,6 +1,6 @@
 # Security and responsible publication
 
-LaunchGuard does not require a visitor wallet connection. API requests are made by the server; keys must not be embedded in browser content.
+LaunchGuard: Proof of Rug Making does not require a visitor wallet connection. API requests are made by the server; keys must not be embedded in browser content.
 
 **Never commit:** production `.env` files, `.jupiter-key`, API credentials, SSH material, private server configuration, database snapshots, transaction logs or other sensitive data.
 

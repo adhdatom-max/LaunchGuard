@@ -1,6 +1,6 @@
 # Licences and acknowledgements
 
-LaunchGuard — **Proof of Rug Making. Not Rug Pulling.** — is an independent educational research project by **ArtemisInk**.
+**LaunchGuard: Proof of Rug Making** — not rug pulling — is an independent educational research project by **ArtemisInk**.
 
 ## CoinGecko and GeckoTerminal — powering discovery
 
@@ -20,4 +20,4 @@ The MIT licence for LaunchGuard's original code does **not** grant rights to pro
 
 Reported developer wallets may disagree across providers. Pool timestamps do not prove mint creation time. Observed behaviours are descriptive, not allegations of fraud, claims of automation, verified identity statements or assessments of investment safety.
 
-**Built by ArtemisInk. Powered by CoinGecko. Enriched by Jupiter.**
+**Built by ArtemisInk. Data by CoinGecko API. Enriched by Jupiter.**
