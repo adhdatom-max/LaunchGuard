@@ -63,6 +63,48 @@ The production instance currently runs on a private server; the sanitised hackat
 
 A typical deployment requires Python 3, a writable SQLite database, a CoinGecko Pro API key available to the collector as `COINGECKO_API_KEY`, and a Jupiter API key held in a private server-side file. API calls are made server-side. The frontend does not need an API key.
 
+## Quick start
+
+Requires Python 3.10+ with SQLite support, a CoinGecko Pro API key and a Jupiter API key. The application uses Python's standard library; no pip dependencies are required.
+
+```sh
+git clone https://github.com/adhdatom-max/LaunchGuard.git
+cd LaunchGuard
+cp .env.example .env
+chmod 600 .env
+```
+
+Edit `.env` to set your own CoinGecko key. Create `src/.jupiter-key` with your own Jupiter key using a text editor, then restrict its permissions:
+
+```sh
+chmod 600 src/.jupiter-key
+set -a
+. ./.env
+set +a
+python3 -c 'import sys; sys.path.insert(0,"src"); import app16; app16.init()'
+```
+
+Run these three commands in separate terminals from the repository root. Load the environment in each terminal:
+
+```sh
+set -a; . ./.env; set +a
+python3 src/app16.py coingecko
+```
+
+```sh
+set -a; . ./.env; set +a
+python3 src/app16.py jupiter
+```
+
+```sh
+set -a; . ./.env; set +a
+python3 src/web18.py
+```
+
+Open http://127.0.0.1:8797/ in your browser. The catalogue starts empty and populates as the collectors run. The production catalogue is not distributed. The optional production hero image is excluded from this source release, so the local hero image will be missing unless you supply your own `src/hero.webp`.
+
+Stop the three processes with Ctrl+C. API usage is subject to your provider plan; adjust the daily CoinGecko ceiling accordingly. Never commit the local credentials or generated database.
+
 ## Credits
 
 Independent project by **ArtemisInk**. Token discovery powered by **[CoinGecko](https://www.coingecko.com/en/api)** and **[GeckoTerminal](https://www.geckoterminal.com/)**; metadata and reported developer information enriched with **[Jupiter](https://dev.jup.ag/)**. Thanks to both teams for making open-ended Solana research possible.
