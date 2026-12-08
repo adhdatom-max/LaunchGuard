@@ -22,6 +22,14 @@ A **reported developer wallet** is an address returned by CoinGecko or Jupiter, 
 
 **No wallet connection, trading, automated execution, blacklist, accusation, or investment recommendation.**
 
+## How CoinGecko is used
+
+CoinGecko's on-chain API is the primary discovery source. The collector indexes Solana pool and token identifiers, pool creation timestamps, liquidity, volume and other available market observations. A persistent SQLite catalogue deduplicates token mints and caches observations. The collector enforces a daily request ceiling of 5,000 calls. Jupiter supplements this catalogue with reported developer addresses and metadata; it does not replace CoinGecko discovery.
+
+## How Solana is used
+
+Solana token mint addresses are the canonical identifiers linking pool observations, token metadata and reported developer wallets. The application groups distinct mints by reported wallet and compares observed pool timestamps to expose repeat and rapid activity. This is read-only analysis of provider-sourced Solana on-chain data, not a transaction execution service or independent verification of every mint transaction.
+
 ## Architecture
 
 ```text
@@ -45,13 +53,13 @@ CoinGecko API / GeckoTerminal pool discovery
 
 The deployed Kit 16 configuration uses a **5,000-per-day CoinGecko request ceiling** enforced by the collector and a separate Jupiter enrichment service. The Jupiter batch size is 100 mints. These are application-level settings, not a guarantee of any provider's quota or service availability.
 
-## Development timeline
+## Built from 1 December 2026
 
 LaunchGuard began as a Solana launch-activity prototype. The hackathon build from **1 December 2026 onward** introduced the CoinGecko long-tail catalogue, CoinGecko-powered discovery, Jupiter batch developer enrichment, creator profile integration, and pool-timestamp behaviour views. This new integration and analysis is the hackathon submission; it is not a claim that all earlier LaunchGuard code was written during the event.
 
 ## Source and deployment
 
-The production instance currently runs on a private server; source and deployment files will be added after sanitisation. Do **not** publish the production SQLite database, API keys, `.env`, `.jupiter-key`, service credentials, or copied third-party image collections.
+The production instance currently runs on a private server; the sanitised hackathon application source is published in [src/](src/). Production credentials, databases and deployment-specific configuration are excluded. Do **not** publish the production SQLite database, API keys, `.env`, `.jupiter-key`, service credentials, or copied third-party image collections.
 
 A typical deployment requires Python 3, a writable SQLite database, a CoinGecko Pro API key available to the collector as `COINGECKO_API_KEY`, and a Jupiter API key held in a private server-side file. API calls are made server-side. The frontend does not need an API key.
 
