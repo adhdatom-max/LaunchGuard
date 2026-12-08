@@ -8,6 +8,10 @@
 
 LaunchGuard is an educational Solana token research tool. Search a token by mint, name, symbol, or a reported developer wallet, then follow the wallet to a profile of other tokens attributed to it. Profiles describe observable patterns rather than assign scam labels or investment-risk scores.
 
+## Demo video
+
+[Watch the LaunchGuard hackathon demo on YouTube](https://youtu.be/pnzzSpwenEk)
+
 ## What it does
 
 - **Token discovery:** CoinGecko / GeckoTerminal pool data provides a growing catalogue of Solana tokens and pool observations.
