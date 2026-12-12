@@ -11,3 +11,8 @@ Read AI_POLICY.md, CONTRIBUTING.md and the README before changing files. Follow 
 
 ## Project-specific constraints
 Distinguish observed evidence from inferred risk. Do not label creators fraudulent without substantiation. Follow SECURITY.md and SOURCE-NOTES.md.
+
+## AI governance and scope
+Follow the [AI contribution policy](AI_POLICY.md). Human authorization, review and validation are required. Stay within approved scope.
+## Build and test commands
+Python 3.10+, standard library only. Run `python3 -m compileall -q src` for syntax validation; this is not a functional test. Never run live collectors in CI.
